@@ -39,20 +39,26 @@ export default function NetflixNavbar() {
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-8">
           <button onClick={() => scrollToSection('hero')} className="font-playfair text-2xl md:text-3xl font-bold gold-gradient cursor-pointer">
-            HER STORY
+            AYUSHI'S STORY
           </button>
           <div className="hidden md:flex gap-6 font-inter text-sm">
             <button onClick={() => scrollToSection('hero')} className="text-softIvory/80 hover:text-warmGold transition-colors">
               Home
             </button>
-            <button onClick={() => scrollToSection('the-girl-who-dared')} className="text-softIvory/80 hover:text-warmGold transition-colors">
-              Journey
+            <button onClick={() => scrollToSection('quiet-grind')} className="text-softIvory/80 hover:text-warmGold transition-colors">
+              The Grind
             </button>
-            <button onClick={() => scrollToSection('milestones')} className="text-softIvory/80 hover:text-warmGold transition-colors">
-              Achievements
+            <button onClick={() => scrollToSection('visionary-action')} className="text-softIvory/80 hover:text-warmGold transition-colors">
+              Vision
             </button>
-            <button onClick={() => scrollToSection('blog')} className="text-softIvory/80 hover:text-warmGold transition-colors">
-              Story
+            <button onClick={() => scrollToSection('destination-google')} className="text-softIvory/80 hover:text-warmGold transition-colors">
+              Google
+            </button>
+            <button onClick={() => scrollToSection('heart-behind-brilliance')} className="text-softIvory/80 hover:text-warmGold transition-colors">
+              Her Heart
+            </button>
+            <button onClick={() => scrollToSection('finale')} className="text-softIvory/80 hover:text-warmGold transition-colors">
+              Finale
             </button>
           </div>
         </div>
